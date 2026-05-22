@@ -1,0 +1,13 @@
+YatraAi - 
+
+backend - 
+cd backend
+pip install -r requirements.txt
+python main.py
+
+add groq api key in .env of backend
+
+frontend -
+cd frontend
+npm install
+npm run dev 
