@@ -77,3 +77,4 @@ train-chatbot/
 - Replace mock functions in `train_api.py` with actual API calls to RapidAPI or IRCTC.
 - Implement rate limiting and authentication (JWT).
 - Add robust caching (e.g., Redis) for frequent queries to reduce API costs.
+# YatraAi
